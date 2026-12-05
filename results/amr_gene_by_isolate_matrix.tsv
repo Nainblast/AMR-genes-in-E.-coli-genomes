@@ -1,0 +1,46 @@
+Element	Kind	Scope	Class	Subclass	EC01	EC02	EC03	EC04	EC05	EC06	EC07	EC08	EC09	EC10	N_isolates	Replicon(s)	Notes
+aac(3)-IId	gene	core	AMINOGLYCOSIDE	GENTAMICIN	0	0	0	1	0	0	0	0	0	0	1	chromosome	
+aadA1	gene	core	AMINOGLYCOSIDE	STREPTOMYCIN	0	0	1	0	0	0	0	0	0	0	1	plasmid	
+aadA2	gene	core	AMINOGLYCOSIDE	STREPTOMYCIN	0	1	0	1	0	0	0	0	0	0	2	chromosome/plasmid	
+aadA5	gene	core	AMINOGLYCOSIDE	STREPTOMYCIN	1	0	0	0	0	0	0	0	0	0	1	plasmid	
+aph(3'')-Ib	gene	core	AMINOGLYCOSIDE	STREPTOMYCIN	1	0	1	0	0	0	0	0	1	1	4	plasmid	EC03: not an exact match; closest reference shown
+aph(3')-Ia	gene	core	AMINOGLYCOSIDE	KANAMYCIN	0	0	0	0	0	0	0	0	1	0	1	plasmid	
+aph(6)-Id	gene	core	AMINOGLYCOSIDE	STREPTOMYCIN	1	0	1	0	0	0	0	0	1	1	4	plasmid	
+blaTEM-1	gene	core	BETA-LACTAM	BETA-LACTAM	1	0	1	1	0	0	0	1	1	1	6	chromosome/plasmid	
+mph(A)	gene	core	MACROLIDE	AZITHROMYCIN/ERYTHROMYCIN/SPIRAMYCIN/TELITHROMYCIN	1	0	0	0	0	0	0	0	0	0	1	plasmid	
+mrx(A)	gene	core	MACROLIDE	AZITHROMYCIN/ERYTHROMYCIN/SPIRAMYCIN/TELITHROMYCIN	1	0	0	0	0	0	0	0	0	0	1	plasmid	
+sul1	gene	core	SULFONAMIDE	SULFONAMIDE	1	0	1	1	0	0	0	0	0	0	3	chromosome/plasmid	
+sul2	gene	core	SULFONAMIDE	SULFONAMIDE	1	0	1	0	0	0	0	0	1	1	4	plasmid	
+sul3	gene	core	SULFONAMIDE	SULFONAMIDE	0	1	0	0	0	0	0	0	0	0	1	plasmid	
+tet(A)	gene	core	TETRACYCLINE	TETRACYCLINE	0	1	0	0	0	0	0	0	1	0	2	plasmid	EC02: not an exact match; closest reference shown
+tet(B)	gene	core	TETRACYCLINE	TETRACYCLINE	1	0	0	0	0	0	0	0	0	1	2	plasmid	
+dfrA1	gene	core	TRIMETHOPRIM	TRIMETHOPRIM	0	0	1	0	0	0	0	0	0	0	1	plasmid	
+dfrA12	gene	core	TRIMETHOPRIM	TRIMETHOPRIM	0	1	0	1	0	0	0	0	0	0	2	chromosome/plasmid	
+dfrA17	gene	core	TRIMETHOPRIM	TRIMETHOPRIM	1	0	0	0	0	0	0	0	0	1	2	plasmid	
+dfrA5	gene	core	TRIMETHOPRIM	TRIMETHOPRIM	0	0	0	0	0	0	0	0	1	0	1	plasmid	
+blaEC	gene	plus	BETA-LACTAM	BETA-LACTAM	1	1	0	1	0	1	1	1	1	0	7	chromosome	EC01: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC02: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC04: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC06: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC07: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC08: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC09: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown
+blaEC-5	gene	plus	BETA-LACTAM	CEPHALOSPORIN	0	0	1	0	1	0	0	0	0	1	3	chromosome	EC03: plus-scope gene, usually chromosomal/intrinsic in E. coli | EC05: plus-scope gene, usually chromosomal/intrinsic in E. coli | EC10: plus-scope gene, usually chromosomal/intrinsic in E. coli
+acrF	gene	plus	EFFLUX	EFFLUX	1	1	1	1	1	1	0	1	1	1	9	chromosome	EC01: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC02: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC03: gene detected but has an internal stop codon; likely not functional; plus-scope gene, usually chromosomal/intrinsic in E. coli | EC04: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC05: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC06: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC08: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC09: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC10: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown
+emrD	gene	plus	EFFLUX	EFFLUX	1	0	1	1	1	1	0	1	0	1	7	chromosome	EC01: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC03: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC04: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC05: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC06: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC08: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC10: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown
+mdtM	gene	plus	EFFLUX	EFFLUX	1	1	0	0	0	1	1	1	1	0	6	chromosome	EC01: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC02: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC06: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC07: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC08: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown | EC09: plus-scope gene, usually chromosomal/intrinsic in E. coli; not an exact match; closest reference shown
+blaTEMp_C32T	point mutation	core	BETA-LACTAM	AMOXICILLIN-CLAVULANIC_ACID/PIPERACILLIN-TAZOBACTAM/TICARCILLIN-CLAVULANIC_ACID	0	0	1	0	0	0	0	0	0	0	1	plasmid	
+ptsI_V25I	point mutation	core	FOSFOMYCIN	FOSFOMYCIN	0	0	0	1	0	0	0	1	0	0	2	chromosome	
+uhpT_E350Q	point mutation	core	FOSFOMYCIN	FOSFOMYCIN	1	0	0	1	0	0	0	1	0	1	4	chromosome	
+cyaA_S352T	point mutation	core	FOSMIDOMYCIN	FOSMIDOMYCIN	1	0	0	0	0	1	0	0	0	0	2	chromosome	
+acrR_S25Ter	point mutation	core	MULTIDRUG	AMPICILLIN/CHLORAMPHENICOL/FLUOROQUINOLONE/RIFAMPIN/TETRACYCLINE	0	0	0	0	0	0	0	1	0	0	1	chromosome	EC08: disrupting mutation (frameshift/stop) in this gene
+marR_L17TerfsTer0	point mutation	core	MULTIDRUG	AMPICILLIN/CHLORAMPHENICOL/QUINOLONE/RIFAMPIN/TETRACYCLINE	1	0	0	0	0	0	0	0	0	0	1	chromosome	EC01: disrupting mutation (frameshift/stop) in this gene
+marR_S3N	point mutation	core	MULTIDRUG	AMPICILLIN/CHLORAMPHENICOL/QUINOLONE/RIFAMPIN/TETRACYCLINE	0	0	0	0	0	0	0	0	0	1	1	chromosome	
+nfsA_N134IfsTer94	point mutation	core	NITROFURAN	NITROFURANTOIN	0	0	0	0	0	0	0	0	0	1	1	chromosome	EC10: disrupting mutation (frameshift/stop) in this gene
+nfsA_N179TfsTer77	point mutation	core	NITROFURAN	NITROFURANTOIN	1	0	0	0	0	0	0	0	0	0	1	chromosome	EC01: disrupting mutation (frameshift/stop) in this gene
+gyrA_D87N	point mutation	core	QUINOLONE	QUINOLONE	1	1	0	0	0	0	0	1	0	1	4	chromosome	
+gyrA_S83A	point mutation	core	QUINOLONE	QUINOLONE	0	0	0	0	0	0	0	0	1	0	1	chromosome	
+gyrA_S83L	point mutation	core	QUINOLONE	QUINOLONE	1	1	0	1	0	0	0	1	0	1	5	chromosome	
+parC_E84V	point mutation	core	QUINOLONE	QUINOLONE	0	0	0	0	0	0	0	1	0	0	1	chromosome	
+parC_S57T	point mutation	core	QUINOLONE	QUINOLONE	1	0	0	0	0	0	0	0	0	0	1	chromosome	
+parC_S80I	point mutation	core	QUINOLONE	QUINOLONE	1	1	0	0	0	0	0	1	0	1	4	chromosome	
+parC_S80R	point mutation	core	QUINOLONE	QUINOLONE	0	0	0	1	0	0	0	0	0	0	1	chromosome	
+parE_I529L	point mutation	core	QUINOLONE	QUINOLONE	0	0	0	1	0	0	0	1	0	0	2	chromosome	
+parE_L416F	point mutation	core	QUINOLONE	QUINOLONE	1	0	0	0	0	0	0	0	0	1	2	chromosome	
+parE_S458A	point mutation	core	QUINOLONE	QUINOLONE	0	1	0	0	0	0	0	0	0	0	1	chromosome	
+parE_S458L	point mutation	core	QUINOLONE	QUINOLONE	0	0	0	1	0	0	0	0	0	0	1	chromosome	
+gyrA_D87G	point mutation	core	QUINOLONE/TRICLOSAN	QUINOLONE/TRICLOSAN	0	0	0	1	1	0	0	0	0	0	2	chromosome	

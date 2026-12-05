@@ -1,0 +1,6 @@
+data/raw_genomes/
+*.fna
+*.fna.gz
+*.zip
+__pycache__/
+.DS_Store
